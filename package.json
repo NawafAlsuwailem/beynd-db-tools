@@ -1,0 +1,27 @@
+{
+  "name": "@beynd/db-tools",
+  "version": "1.2.9",
+  "description": "Beynd Liquibase CLI for generating migration files",
+  "main": "index.js",
+  "devDependencies": {
+    "@beynd/commitizen-config": "^1.2.7"
+  },
+  "bin": {
+    "beynddb": "bin/beynddb"
+  },
+  "scripts": {
+    "commit": "cz"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0"
+  },
+  "files": [
+    "bin",
+    "index.js",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "http://localhost:8081/repository/npm-internal/"
+  }
+}
